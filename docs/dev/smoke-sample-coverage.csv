@@ -27,6 +27,7 @@ edge-strategy-reviewer,smoke,review_strategy_drafts.py --help,,unavailable,
 event-edge-miner,excluded,ineligible,,unavailable,No required third-party dependency for the nightly runner.
 exit-manager,excluded,ineligible,,unavailable,No required third-party dependency for the nightly runner.
 exposure-coach,excluded,ineligible,,unavailable,No required third-party dependency for the nightly runner.
+extended-hours-movers,excluded,ineligible,,unavailable,No required third-party dependency for the nightly runner.
 failed-rally-screener,smoke,screen_failed_rally.py --help,,unavailable,
 finviz-screener,excluded,ineligible,,unavailable,No required third-party dependency for the nightly runner.
 ftd-detector,smoke,ftd_detector.py --help,,unavailable,

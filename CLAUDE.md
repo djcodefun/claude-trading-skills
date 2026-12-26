@@ -259,6 +259,7 @@ The table below is **auto-generated** from `skills-index.yaml` by `scripts/gener
 | **Event Edge Miner** | ❌ Not used | ❌ Not used | ❌ Not used | Checked research_panel 1.0 snapshot and timestamped earnings events JSON |
 | **Exit Manager** | ❌ Not used | ❌ Not used | ❌ Not used | Saved long-position data; no broker execution |
 | **Exposure Coach** | ❌ Not used | ❌ Not used | ❌ Not used | Synthesizes signals from other skills; pure calculation |
+| **Extended Hours Movers** | ❌ Not used | ✅ Required | ❌ Not used | FINVIZ Elite export for the stock universe, after-hours price and volume, and latest headline |
 | **FTD Detector** | ✅ Required | ❌ Not used | ❌ Not used | Daily ^GSPC and ^IXIC history and quotes via FMP. --nasdaq-symbol QQQ selects an ETF proxy. --input-dir reads an existing snapshot without live calls. |
 | **FXMacroData Calendar** | ❌ Not used | ❌ Not used | ❌ Not used | FXMacroData REST API; public USD calendar rows work without a key |
 | **Failed Rally Screener** | 🟡 Optional | ❌ Not used | ❌ Not used | Optional fresh dividend-adjusted daily OHLC via FMP_API_KEY (--fmp); access depends on the FMP plan |

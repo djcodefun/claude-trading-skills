@@ -108,6 +108,7 @@ testpaths = [
     "skills/exit-manager/scripts/tests",
     "skills/exposure-coach/scripts/tests",
     "skills/failed-rally-screener/scripts/tests",
+    "skills/extended-hours-movers/scripts/tests",
     "skills/finviz-screener/scripts/tests",
     "skills/ftd-detector/scripts/tests",
     "skills/futures-position-sizer/scripts/tests",
