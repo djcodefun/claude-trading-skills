@@ -578,6 +578,31 @@
       "timeframe": "daily"
     },
     {
+      "category": "swing-opportunity",
+      "difficulty": "intermediate",
+      "display_name": "Extended Hours Movers",
+      "id": "extended-hours-movers",
+      "integrations": [
+        {
+          "id": "finviz",
+          "requirement": "required",
+          "type": "screener"
+        },
+        {
+          "id": "yahoo_public",
+          "requirement": "required",
+          "type": "market_data"
+        }
+      ],
+      "operational_role": {
+        "rationale": "Scans after-hours or pre-market movers on demand, outside the regular-session workflows.",
+        "type": "standalone"
+      },
+      "status": "experimental",
+      "summary": "Find after-hours and pre-market US stock movers that pass two tests, real trading at the new price and a fresh catalyst that matches the direction.",
+      "timeframe": "event-driven"
+    },
+    {
       "category": "advanced-satellite",
       "difficulty": "advanced",
       "display_name": "Failed Rally Screener",
